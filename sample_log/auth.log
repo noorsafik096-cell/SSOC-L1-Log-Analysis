@@ -1,0 +1,7 @@
+Dec 09 10:01:12 ubuntu sshd[1012]: Failed password for invalid user admin from 192.168.1.50 port 50122 ssh2
+Dec 09 10:01:15 ubuntu sshd[1013]: Failed password for invalid user admin from 192.168.1.50 port 50123 ssh2
+Dec 09 10:01:18 ubuntu sshd[1014]: Failed password for user root from 192.168.1.50 port 50124 ssh2
+Dec 09 10:02:10 ubuntu sshd[1015]: Accepted password for user1 from 192.168.1.20 port 50125 ssh2
+Dec 09 10:05:30 ubuntu sshd[1016]: Failed password for invalid user test from 10.0.0.15 port 50126 ssh2
+Dec 09 10:05:35 ubuntu sshd[1017]: Failed password for invalid user test from 10.0.0.15 port 50127 ssh2
+Dec 09 10:05:40 ubuntu sshd[1018]: Failed password for invalid user test from 10.0.0.15 port 50128 ssh2
